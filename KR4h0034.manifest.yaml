@@ -1,0 +1,56 @@
+canonical_identifier: bkk:krp/KR4h0034/v1
+canonical_location: https://kanripo.org/bkk/KR4h0034/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 樂府詩集一百卷
+  identifiers:
+    krp: KR4h0034
+  tags:
+    tls-dates: dat04500
+    kr-categories: KR4h
+    tls-internal: swl
+  source:
+    repository: tls-texts
+    path: data/tls/KR4h0034.xml
+  edition:
+    short: bkk
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+- short: WYG
+  label: 【四庫全書・文淵閣】
+- short: krp
+assets:
+  parts:
+  - {seq: 17, filename: KR4h0034_017.yaml, hash: 'sha256:a991fd4d3869a95d4d665f54b2d372891b0eb67f781fc828ce1ddd0878a16128'}
+  - {seq: 92, filename: KR4h0034_092.yaml, hash: 'sha256:bc4994d4b9b4b8484419068f24f66379564277aa234e7f87c55fe457d3c5d250'}
+  markers:
+  - {seq: 17, role: markers, filename: assets/KR4h0034_017.markers.yaml, hash: 'sha256:3568d15db5408b7da94d1a461b238b5c85ffe87c2af11678291315495fd64f1d'}
+  - {seq: 92, role: markers, filename: assets/KR4h0034_092.markers.yaml, hash: 'sha256:004fb931dc9c07b29f433cf12f4907801cba485faab711b658a5e02294f3cc31'}
+table_of_contents:
+- ref:
+    seq: 17
+    marker_id: KR4h0034_CHANT_017-1a.1-h
+    span:
+    - body
+    - 0
+    - 3680
+  label: 巫山高二十一首
+  type: section
+  level: 1
+- ref:
+    seq: 92
+    marker_id: KR4h0034_CHANT_092-1a.1-h
+    span:
+    - body
+    - 0
+    - 2684
+  label: 塞上曲二十首
+  type: section
+  level: 1
+hash: sha256:21b13046e5a73e44873320574f42d7ed961c34f8f8161ef45994aeb41be17597
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

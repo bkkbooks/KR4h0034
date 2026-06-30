@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4h0034/WYG/v1/juan/99
+seq: 99
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 樂府詩集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 22:11:57.836055'
+  source:
+    repository: kanripo
+    path: KR4h0034/KR4h0034_099.txt
+hash: sha256:1e9594c484f115ebbe58ee206c8815687c9798796f3c806d4e0848bd4a774310
