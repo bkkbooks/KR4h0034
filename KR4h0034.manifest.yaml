@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4h0034/v1
 canonical_location: https://kanripo.org/bkk/KR4h0034/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 樂府詩集一百卷
   identifiers:
@@ -24,11 +24,11 @@ editions:
 - short: krp
 assets:
   parts:
-  - {seq: 17, filename: KR4h0034_017.yaml, hash: 'sha256:7b485fa1face82a4b34523ef1c9386d72336ef91437ff2a4200abc935f4f7242'}
-  - {seq: 92, filename: KR4h0034_092.yaml, hash: 'sha256:1b15dd1ee96df33f16c134f7b3d8ecfdfc24ff3c51f38f44b2c8e5348ff1a203'}
+  - {seq: 17, filename: KR4h0034_017.yaml, hash: 'sha256:a668cfaa1f207c2043e3a583333c19c90cb152b0547ab7ed1080f05ed301a2c5'}
+  - {seq: 92, filename: KR4h0034_092.yaml, hash: 'sha256:02347c2e6c764540e7a71459d7b716fd476546acf6fa489a8245e717db694ff6'}
   markers:
-  - {seq: 17, role: markers, filename: assets/KR4h0034_017.markers.yaml, hash: 'sha256:dee37b981af0ce17b03a6596a3d27a110ec9b99f55a9bd742f6e5e509c5a0837'}
-  - {seq: 92, role: markers, filename: assets/KR4h0034_092.markers.yaml, hash: 'sha256:13b15faf189c56bcd1b98b36de4afe05632eecefb3a6791f987ef3293f228da8'}
+  - {seq: 17, role: markers, filename: assets/KR4h0034_017.markers.yaml, hash: 'sha256:9422a090745cf0c45a159d729b1b9cca924318863585f1cc32c70a1f20542e13'}
+  - {seq: 92, role: markers, filename: assets/KR4h0034_092.markers.yaml, hash: 'sha256:7d4fce46693dacf93585f85df87c5d207e6a04c75b6c33266335a448176a0575'}
 table_of_contents:
 - ref:
     seq: 17
@@ -50,4 +50,7 @@ table_of_contents:
   label: 塞上曲二十首
   type: section
   level: 1
-hash: sha256:48d138bb8b852f75f26a6c3c5a1332a6be22f7d6b947041f020d6470f2fae567
+hash: sha256:5dda0a9c671436c03ba19eb7aee679b6baf5e0a1ddd475e5f11180f50ee6f3f0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
