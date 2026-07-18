@@ -105,6 +105,7 @@ markers:
   - {type: line-break, offset: 175, content: '', id: KR4h0034_SBCK_081-1b06}
   - {type: punctuation, offset: 188, content: (, id: KR4h0034_krp_081-bkkpn1}
   - {type: variant, offset: 188, length: 0, content: '', WYG: 一作}
+  - {type: voice, offset: 188, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 190, content: /, id: KR4h0034_krp_081-bkkpn2}
   - {type: variant, offset: 190, length: 2, content: 一作, WYG: ''}
   - {type: punctuation, offset: 192, content: ), id: KR4h0034_krp_081-bkkpn3}
@@ -203,6 +204,7 @@ markers:
   - {type: line-break, offset: 431, content: '', id: KR4h0034_SBCK_081-2b02}
   - {type: punctuation, offset: 438, content: (, id: KR4h0034_krp_081-bkkpn4}
   - {type: variant, offset: 438, length: 1, content: 晴, WYG: ''}
+  - {type: voice, offset: 438, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 439, content: /, id: KR4h0034_krp_081-bkkpn5}
   - {type: punctuation, offset: 441, content: ), id: KR4h0034_krp_081-bkkpn6}
   - {type: 'kr:newline', offset: 441, content: '
@@ -625,6 +627,7 @@ markers:
   - {type: line-break, offset: 1431, content: '', id: KR4h0034_SBCK_081-5b10}
   - {type: punctuation, offset: 1450, content: (, id: KR4h0034_krp_081-bkkpn7}
   - {type: variant, offset: 1450, length: 1, content: 長, WYG: ''}
+  - {type: voice, offset: 1450, length: 3, name: note, id: n3}
   - {type: punctuation, offset: 1451, content: /, id: KR4h0034_krp_081-bkkpn8}
   - {type: punctuation, offset: 1453, content: ), id: KR4h0034_krp_081-bkkpn9}
   - {type: 'kr:newline', offset: 1453, content: '
@@ -1327,6 +1330,7 @@ markers:
   - {type: line-break, offset: 3040, content: '', id: KR4h0034_SBCK_081-11a10}
   - {type: punctuation, offset: 3044, content: (, id: KR4h0034_krp_081-bkkpn10}
   - {type: variant, offset: 3044, length: 1, content: 娘, WYG: ''}
+  - {type: voice, offset: 3044, length: 3, name: note, id: n4}
   - {type: punctuation, offset: 3045, content: /, id: KR4h0034_krp_081-bkkpn11}
   - {type: punctuation, offset: 3047, content: ), id: KR4h0034_krp_081-bkkpn12}
   - {type: variant, offset: 3047, length: 0, content: '', WYG: 娘}
@@ -1461,4 +1465,4 @@ markers:
 
       ', id: KR4h0034_krp_081-bkkkrnewl275}
   back: []
-hash: sha256:45248a9d97191074471052963590fd81535722815e7bc5956c188574edb8f734
+hash: sha256:f33c56602a6619c294bb2d66b548156c645746ce18caf368b5f5133e1e1e39bb

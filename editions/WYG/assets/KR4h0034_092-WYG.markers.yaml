@@ -439,6 +439,7 @@ markers:
       ', id: KR4h0034_WYG_092-bkkkrnewl91}
   - {type: line-break, offset: 1324, content: '', id: KR4h0034_WYG_092-6a08}
   - {type: punctuation, offset: 1336, content: (, id: KR4h0034_WYG_092-bkkpn1}
+  - {type: voice, offset: 1336, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 1337, content: /, id: KR4h0034_WYG_092-bkkpn2}
   - {type: punctuation, offset: 1338, content: ), id: KR4h0034_WYG_092-bkkpn3}
   - {type: 'kr:newline', offset: 1346, content: '
@@ -721,9 +722,11 @@ markers:
       ', id: KR4h0034_WYG_092-bkkkrnewl152}
   - {type: line-break, offset: 2268, content: '', id: KR4h0034_WYG_092-10a02}
   - {type: punctuation, offset: 2272, content: (, id: KR4h0034_WYG_092-bkkpn4}
+  - {type: voice, offset: 2272, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 2276, content: /, id: KR4h0034_WYG_092-bkkpn5}
   - {type: punctuation, offset: 2279, content: ), id: KR4h0034_WYG_092-bkkpn6}
   - {type: punctuation, offset: 2289, content: (, id: KR4h0034_WYG_092-bkkpn7}
+  - {type: voice, offset: 2289, length: 7, name: note, id: n3}
   - {type: punctuation, offset: 2292, content: /, id: KR4h0034_WYG_092-bkkpn8}
   - {type: punctuation, offset: 2295, content: ), id: KR4h0034_WYG_092-bkkpn9}
   - {type: 'kr:newline', offset: 2295, content: '
@@ -769,6 +772,7 @@ markers:
       ', id: KR4h0034_WYG_092-bkkkrnewl161}
   - {type: line-break, offset: 2408, content: '', id: KR4h0034_WYG_092-10b02}
   - {type: punctuation, offset: 2416, content: (, id: KR4h0034_WYG_092-bkkpn13}
+  - {type: voice, offset: 2416, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 2418, content: /, id: KR4h0034_WYG_092-bkkpn14}
   - {type: punctuation, offset: 2420, content: ), id: KR4h0034_WYG_092-bkkpn15}
   - {type: 'kr:newline', offset: 2431, content: '
@@ -878,4 +882,4 @@ markers:
 
       ', id: KR4h0034_WYG_092-bkkkrnewl184}
   back: []
-hash: sha256:899b6df7248b63545981375169656ed1afd827f25e1bda85aed91306e0793466
+hash: sha256:bdbdc7b7ea8339dfce48f4e35e1661b8c7db9a7c2c41b9179aacee480f36090d

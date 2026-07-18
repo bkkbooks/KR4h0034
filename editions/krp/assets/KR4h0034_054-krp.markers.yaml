@@ -219,6 +219,7 @@ markers:
   - {type: variant, offset: 463, length: 1, content: 邦, SBCK: 􅀖}
   - {type: punctuation, offset: 471, content: (, id: KR4h0034_krp_054-bkkpn1}
   - {type: variant, offset: 471, length: 1, content: 瑞, WYG: ''}
+  - {type: voice, offset: 471, length: 3, name: note, id: n1}
   - {type: punctuation, offset: 472, content: /, id: KR4h0034_krp_054-bkkpn2}
   - {type: punctuation, offset: 474, content: ), id: KR4h0034_krp_054-bkkpn3}
   - {type: variant, offset: 474, length: 0, content: '', WYG: 瑞}
@@ -750,12 +751,14 @@ markers:
   - {type: line-break, offset: 1901, content: '', id: KR4h0034_SBCK_054-6b10}
   - {type: punctuation, offset: 1904, content: (, id: KR4h0034_krp_054-bkkpn4}
   - {type: variant, offset: 1904, length: 1, content: 石, WYG: ''}
+  - {type: voice, offset: 1904, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 1905, content: /, id: KR4h0034_krp_054-bkkpn5}
   - {type: punctuation, offset: 1907, content: ), id: KR4h0034_krp_054-bkkpn6}
   - {type: variant, offset: 1907, length: 0, content: '', WYG: 石}
   - {type: variant, offset: 1918, length: 1, content: 華, SBCK: 􅂠}
   - {type: punctuation, offset: 1919, content: (, id: KR4h0034_krp_054-bkkpn7}
   - {type: variant, offset: 1919, length: 1, content: 軍, WYG: ''}
+  - {type: voice, offset: 1919, length: 3, name: note, id: n3}
   - {type: punctuation, offset: 1920, content: /, id: KR4h0034_krp_054-bkkpn8}
   - {type: punctuation, offset: 1922, content: ), id: KR4h0034_krp_054-bkkpn9}
   - {type: variant, offset: 1922, length: 0, content: '', WYG: 軍}
@@ -1109,6 +1112,7 @@ markers:
   - {type: line-break, offset: 2837, content: '', id: KR4h0034_SBCK_054-9b04}
   - {type: punctuation, offset: 2850, content: (, id: KR4h0034_krp_054-bkkpn10}
   - {type: variant, offset: 2850, length: 1, content: 鑮, WYG: ''}
+  - {type: voice, offset: 2850, length: 3, name: note, id: n4}
   - {type: punctuation, offset: 2851, content: /, id: KR4h0034_krp_054-bkkpn11}
   - {type: punctuation, offset: 2853, content: ), id: KR4h0034_krp_054-bkkpn12}
   - {type: variant, offset: 2853, length: 0, content: '', WYG: 鑮}
@@ -1271,4 +1275,4 @@ markers:
 
       ', id: KR4h0034_krp_054-bkkkrnewl238}
   back: []
-hash: sha256:e52a41e5509e835f1ab5439ac1714629719784a38978dd12eb271613d12aac19
+hash: sha256:4e42a69125a49df9fe70979126a45cb07d48459ffc165d099d8a2b4c2a18b736

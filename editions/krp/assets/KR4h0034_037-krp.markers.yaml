@@ -1300,6 +1300,7 @@ markers:
   - {type: 'kr:non-cjk', offset: 3392, content: ■, id: KR4h0034_krp_037-bkkkrnonc1}
   - {type: punctuation, offset: 3392, content: ), id: KR4h0034_krp_037-bkkpn92}
   - {type: variant, offset: 3392, length: 1, content: 草, SBCK: 􅇀}
+  - {type: 'voice:problem', offset: 3392, length: 0, id: KR4h0034_krp_037-bkkvprob1, source: parens, bucket: body, code: unmatched-open, message: unmatched '(' at offset 3392}
   - {type: 'kr:newline', offset: 3412, content: '
 
       ', id: KR4h0034_krp_037-bkkkrnewl231}
@@ -1366,4 +1367,4 @@ markers:
 
       ', id: KR4h0034_krp_037-bkkkrnewl244}
   back: []
-hash: sha256:0efbc4b1e1acc66508db283cfdc80ecc1b7778040724b7a7fe4bc4cea8d44d16
+hash: sha256:7baf851cae3a1c146058819ac494a7ca8cd49d1a4378d091d1f13da70802b257

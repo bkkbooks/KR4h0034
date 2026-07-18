@@ -505,6 +505,7 @@ markers:
   - {type: variant, offset: 1325, length: 1, content: 朙, WYG: 明}
   - {type: punctuation, offset: 1329, content: (, id: KR4h0034_krp_092-bkkpn1}
   - {type: variant, offset: 1329, length: 0, content: '', WYG: 去}
+  - {type: voice, offset: 1329, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 1330, content: /, id: KR4h0034_krp_092-bkkpn2}
   - {type: variant, offset: 1330, length: 1, content: 去, WYG: ''}
   - {type: punctuation, offset: 1331, content: ), id: KR4h0034_krp_092-bkkpn3}
@@ -835,11 +836,13 @@ markers:
   - {type: line-break, offset: 2261, content: '', id: KR4h0034_SBCK_092-7b02}
   - {type: variant, offset: 2263, length: 3, content: 城戰龍, WYG: ''}
   - {type: punctuation, offset: 2265, content: (, id: KR4h0034_krp_092-bkkpn4}
+  - {type: voice, offset: 2265, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 2268, content: /, id: KR4h0034_krp_092-bkkpn5}
   - {type: punctuation, offset: 2272, content: ), id: KR4h0034_krp_092-bkkpn6}
   - {type: variant, offset: 2272, length: 0, content: '', WYG: 龍城戰}
   - {type: punctuation, offset: 2282, content: (, id: KR4h0034_krp_092-bkkpn7}
   - {type: variant, offset: 2282, length: 0, content: '', WYG: 一作黄}
+  - {type: voice, offset: 2282, length: 7, name: note, id: n3}
   - {type: punctuation, offset: 2285, content: /, id: KR4h0034_krp_092-bkkpn8}
   - {type: variant, offset: 2285, length: 3, content: 一作黄, WYG: ''}
   - {type: punctuation, offset: 2288, content: ), id: KR4h0034_krp_092-bkkpn9}
@@ -886,6 +889,7 @@ markers:
   - {type: line-break, offset: 2400, content: '', id: KR4h0034_SBCK_092-7b10}
   - {type: punctuation, offset: 2408, content: (, id: KR4h0034_krp_092-bkkpn12}
   - {type: variant, offset: 2408, length: 0, content: '', WYG: 一作}
+  - {type: voice, offset: 2408, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 2410, content: /, id: KR4h0034_krp_092-bkkpn13}
   - {type: variant, offset: 2410, length: 2, content: 一作, WYG: ''}
   - {type: punctuation, offset: 2412, content: ), id: KR4h0034_krp_092-bkkpn14}
@@ -1022,4 +1026,4 @@ markers:
 
       ', id: KR4h0034_krp_092-bkkkrnewl191}
   back: []
-hash: sha256:2170b6c2138edbbe0ddc7707dcb220831903f8d5e41e6f61ffc40c3956262ed7
+hash: sha256:82af002a9f374729fc450272723e7ae3788069c7a950972a502e1fd0dfd63989

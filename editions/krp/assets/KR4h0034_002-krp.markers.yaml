@@ -548,6 +548,7 @@ markers:
   - {type: variant, offset: 1361, length: 1, content: 􅋠, WYG: 思}
   - {type: punctuation, offset: 1371, content: (, id: KR4h0034_krp_002-bkkpn1}
   - {type: variant, offset: 1371, length: 1, content: 權, WYG: ''}
+  - {type: voice, offset: 1371, length: 3, name: note, id: n1}
   - {type: punctuation, offset: 1372, content: /, id: KR4h0034_krp_002-bkkpn2}
   - {type: punctuation, offset: 1374, content: ), id: KR4h0034_krp_002-bkkpn3}
   - {type: variant, offset: 1374, length: 0, content: '', WYG: 權}
@@ -877,6 +878,7 @@ markers:
   - {type: indent, offset: 2112, content: 　　　　　, id: KR4h0034_krp_002-bkkind87}
   - {type: punctuation, offset: 2118, content: (, id: KR4h0034_krp_002-bkkpn4}
   - {type: variant, offset: 2118, length: 0, content: '', WYG: 一本缺}
+  - {type: voice, offset: 2118, length: 6, name: note, id: n2}
   - {type: punctuation, offset: 2121, content: /, id: KR4h0034_krp_002-bkkpn5}
   - {type: variant, offset: 2121, length: 3, content: 一本缺, WYG: ''}
   - {type: punctuation, offset: 2124, content: ), id: KR4h0034_krp_002-bkkpn6}
@@ -1114,6 +1116,7 @@ markers:
   - {type: line-break, offset: 2731, content: '', id: KR4h0034_SBCK_002-9b11}
   - {type: punctuation, offset: 2731, content: (, id: KR4h0034_krp_002-bkkpn7}
   - {type: variant, offset: 2731, length: 0, content: '', WYG: 下}
+  - {type: voice, offset: 2731, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 2732, content: /, id: KR4h0034_krp_002-bkkpn8}
   - {type: variant, offset: 2732, length: 1, content: 下, WYG: ''}
   - {type: punctuation, offset: 2733, content: ), id: KR4h0034_krp_002-bkkpn9}
@@ -1138,6 +1141,7 @@ markers:
   - {type: variant, offset: 2764, length: 1, content: 恆, WYG: 恒}
   - {type: punctuation, offset: 2774, content: (, id: KR4h0034_krp_002-bkkpn10}
   - {type: variant, offset: 2774, length: 0, content: '', WYG: 一本缺}
+  - {type: voice, offset: 2774, length: 6, name: note, id: n4}
   - {type: punctuation, offset: 2777, content: /, id: KR4h0034_krp_002-bkkpn11}
   - {type: variant, offset: 2777, length: 3, content: 一本缺, WYG: ''}
   - {type: punctuation, offset: 2780, content: ), id: KR4h0034_krp_002-bkkpn12}
@@ -1246,4 +1250,4 @@ markers:
 
       ', id: KR4h0034_krp_002-bkkkrnewl239}
   back: []
-hash: sha256:f270d6094a25933f3863e9dcb952c0ae44ea297266161e45f34c031410f56d30
+hash: sha256:384eba2bab6ff7c6042db1940b4ac90e1585bb279fc8df7e9ca74879b9cc2d83

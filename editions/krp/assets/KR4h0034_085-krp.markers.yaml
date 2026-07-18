@@ -234,6 +234,7 @@ markers:
   - {type: variant, offset: 430, length: 1, content: 囘, WYG: 回}
   - {type: punctuation, offset: 438, content: (, id: KR4h0034_krp_085-bkkpn1}
   - {type: variant, offset: 438, length: 1, content: 將, WYG: ''}
+  - {type: voice, offset: 438, length: 3, name: note, id: n1}
   - {type: punctuation, offset: 439, content: /, id: KR4h0034_krp_085-bkkpn2}
   - {type: punctuation, offset: 441, content: ), id: KR4h0034_krp_085-bkkpn3}
   - {type: variant, offset: 441, length: 0, content: '', WYG: 將}
@@ -306,6 +307,7 @@ markers:
   - {type: variant, offset: 592, length: 1, content: 爲, WYG: 為}
   - {type: punctuation, offset: 604, content: (, id: KR4h0034_krp_085-bkkpn4}
   - {type: variant, offset: 604, length: 1, content: 極, WYG: ''}
+  - {type: voice, offset: 604, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 605, content: /, id: KR4h0034_krp_085-bkkpn5}
   - {type: punctuation, offset: 607, content: ), id: KR4h0034_krp_085-bkkpn6}
   - {type: variant, offset: 607, length: 0, content: '', WYG: 極}
@@ -1171,6 +1173,7 @@ markers:
   - {type: line-break, offset: 2411, content: '', id: KR4h0034_SBCK_085-9b06}
   - {type: punctuation, offset: 2415, content: (, id: KR4h0034_krp_085-bkkpn7}
   - {type: variant, offset: 2415, length: 0, content: '', WYG: 一作}
+  - {type: voice, offset: 2415, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 2417, content: /, id: KR4h0034_krp_085-bkkpn8}
   - {type: variant, offset: 2417, length: 2, content: 一作, WYG: ''}
   - {type: punctuation, offset: 2419, content: ), id: KR4h0034_krp_085-bkkpn9}
@@ -1321,6 +1324,7 @@ markers:
   - {type: page-break, offset: 2777, content: '', id: KR4h0034_WYG_085-14b, image: WYG1348/WYG1348-0083d.png}
   - {type: punctuation, offset: 2781, content: (, id: KR4h0034_krp_085-bkkpn10}
   - {type: variant, offset: 2781, length: 1, content: 庫, WYG: ''}
+  - {type: voice, offset: 2781, length: 3, name: note, id: n4}
   - {type: punctuation, offset: 2782, content: /, id: KR4h0034_krp_085-bkkpn11}
   - {type: punctuation, offset: 2784, content: ), id: KR4h0034_krp_085-bkkpn12}
   - {type: variant, offset: 2784, length: 0, content: '', WYG: 庫}
@@ -1457,6 +1461,7 @@ markers:
   - {type: line-break, offset: 3161, content: '', id: KR4h0034_SBCK_085-11b07}
   - {type: punctuation, offset: 3177, content: (, id: KR4h0034_krp_085-bkkpn13}
   - {type: variant, offset: 3177, length: 3, content: 古碑材, WYG: ''}
+  - {type: voice, offset: 3177, length: 7, name: note, id: n5}
   - {type: punctuation, offset: 3180, content: /, id: KR4h0034_krp_085-bkkpn14}
   - {type: punctuation, offset: 3184, content: ), id: KR4h0034_krp_085-bkkpn15}
   - {type: variant, offset: 3184, length: 0, content: '', WYG: 古碑材}
@@ -1511,6 +1516,7 @@ markers:
   - {type: variant, offset: 3315, length: 1, content: 淥, WYG: 渌}
   - {type: variant, offset: 3318, length: 3, content: 雪如霜, WYG: ''}
   - {type: punctuation, offset: 3319, content: (, id: KR4h0034_krp_085-bkkpn16}
+  - {type: voice, offset: 3319, length: 7, name: note, id: n6}
   - {type: punctuation, offset: 3322, content: /, id: KR4h0034_krp_085-bkkpn17}
   - {type: punctuation, offset: 3326, content: ), id: KR4h0034_krp_085-bkkpn18}
   - {type: variant, offset: 3326, length: 0, content: '', WYG: 如霜雪}
@@ -1649,6 +1655,7 @@ markers:
   - {type: variant, offset: 3676, length: 1, content: 珊, SBCK: 􅃢}
   - {type: punctuation, offset: 3683, content: (, id: KR4h0034_krp_085-bkkpn19}
   - {type: variant, offset: 3683, length: 2, content: 輝光, WYG: ''}
+  - {type: voice, offset: 3683, length: 5, name: note, id: n7}
   - {type: punctuation, offset: 3685, content: /, id: KR4h0034_krp_085-bkkpn20}
   - {type: punctuation, offset: 3688, content: ), id: KR4h0034_krp_085-bkkpn21}
   - {type: variant, offset: 3688, length: 0, content: '', WYG: 輝光}
@@ -1681,4 +1688,4 @@ markers:
   - {type: page-break, offset: 3728, content: '', id: KR4h0034_WYG_085-18a, image: WYG1348/WYG1348-0085c.png}
   - {type: page-break, offset: 3728, content: '', id: KR4h0034_WYG_085-18b, image: WYG1348/WYG1348-0085d.png}
   back: []
-hash: sha256:79ff732dddf91d162a4ae2290beac38e8c7a297654dbbff083d667ba172bb416
+hash: sha256:d3473b88ba446762da73ad904c35860f3ae62179c7ddfa6b75e21223bacfc747
